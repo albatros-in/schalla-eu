@@ -232,6 +232,16 @@
         .partner .place { grid-column: 2; text-align: left; }
       }
 
+      /* ---------- Fachmessen ---------- */
+      .fair-sub { font-size: 0.82rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 36px 0 6px; }
+      .fair-sub:first-of-type { margin-top: 0; }
+      .fair-list { border-top: 1px solid var(--line); }
+      .fair { padding: 20px 4px; border-bottom: 1px solid var(--line); }
+      .fair h3 { margin: 0 0 4px; font-size: 1.12rem; font-weight: 800; }
+      .fair p { margin: 0; color: var(--ink-2); font-size: 0.96rem; max-width: 74ch; }
+      .fair p a { color: var(--accent); font-weight: 600; text-decoration: none; }
+      .fair p a:hover { text-decoration: underline; }
+
       /* ---------- floor.in band ---------- */
       .floorin { background: var(--dark); color: var(--dark-ink); border-radius: var(--radius); padding: clamp(28px, 5vw, 48px); display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
       .floorin .fi-name { font-size: clamp(1.9rem, 4.5vw, 3rem); font-weight: 900; letter-spacing: -0.02em; line-height: 1; }
@@ -270,6 +280,7 @@
           <a href="#leistungen" data-i18n="nav.services">Leistungen</a>
           <a href="#kambodscha" data-i18n="nav.cambodia">Kambodscha</a>
           <a href="#partner" data-i18n="nav.partners">Partner</a>
+          <a href="#fachmessen" data-i18n="nav.fairs">Fachmessen</a>
           <a class="btn small js-mail" href="mailto:info@schalla.eu?subject=Projektanfrage%20%C3%BCber%20schalla.eu" data-i18n="nav.cta">Projekt anfragen</a>
         </nav>
         <div class="langswitch" id="langSwitch" role="group" aria-label="Sprache wählen">
@@ -451,6 +462,42 @@
         </div>
       </section>
 
+      <!-- FACHMESSEN -->
+      <section id="fachmessen" style="padding-top: 20px;">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2 data-i18n="tf.h2">Fachmessen</h2>
+            <p data-i18n="tf.intro">Wo sich die Bodenbranche trifft, sind wir unterwegs: Fachmessen sind für uns der Ort für Herstellergespräche, neue Systeme und persönliche Kontakte. Hier finden Sie kommende Termine und Rückblicke auf besuchte Veranstaltungen.</p>
+          </div>
+          <h3 class="fair-sub" data-i18n="tf.upcoming">Demnächst</h3>
+          <div class="fair-list reveal">
+            <div class="fair">
+              <h3 data-i18n="tf.u1t">BAU 2027 — München</h3>
+              <p data-i18n="tf.u1p">11.–15. Januar 2027 · Messe München. Weltleitmesse für Architektur, Materialien und Systeme. Heiko Schalla ist am 13. und 14. Januar 2027 vor Ort — sprechen Sie ihn gern an.</p>
+            </div>
+            <div class="fair">
+              <h3 data-i18n="tf.u2t">World of Concrete India 2027 — Mumbai</h3>
+              <p data-i18n="tf.u2p">20.–22. Oktober 2027 · Bombay Exhibition Centre (NESCO), Mumbai. 13. Ausgabe der indischen Leitmesse für Beton und Bau, mit eigenem Bereich für Industrieböden; Veranstalter: Informa Markets India, über 300 Aussteller. <a href="https://woc-india.com" target="_blank" rel="noopener">woc-india.com</a></p>
+            </div>
+            <div class="fair">
+              <h3 data-i18n="tf.u3t">EXCON 2027 — Bengaluru</h3>
+              <p data-i18n="tf.u3p">7.–11. Dezember 2027 · Bangalore International Exhibition Centre (BIEC). Südasiens große Fachmesse für Baumaschinen und Bautechnik; Veranstalter: CII (Confederation of Indian Industry).</p>
+            </div>
+          </div>
+          <h3 class="fair-sub" data-i18n="tf.reviews">Rückblicke</h3>
+          <div class="fair-list reveal">
+            <div class="fair">
+              <h3 data-i18n="tf.r1t">Xingyi International Symposium &amp; World Flooring Development Summit — Jinjiang, Fujian (China)</h3>
+              <p data-i18n="tf.r1p">17. Ausgabe, 21.–23. April 2026. Das jährliche internationale Treffen der Bodenbranche bei Xingyi in Fujian. Heiko Schalla nahm drei Jahre in Folge teil.</p>
+            </div>
+            <div class="fair">
+              <h3 data-i18n="tf.r2t">World of Concrete India 2026 — Mumbai</h3>
+              <p data-i18n="tf.r2p">12. Ausgabe, 3.–5. Juni 2026 · Bombay Exhibition Centre. Nach Veranstalterangaben über 400 Marken und mehr als 18.000 Fachbesucher.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- KONTAKT -->
       <section id="kontakt" style="padding-top: 10px;">
         <div class="wrap">
@@ -496,6 +543,7 @@
             "nav.services": "Leistungen",
             "nav.cambodia": "Kambodscha",
             "nav.partners": "Partner",
+            "nav.fairs": "Fachmessen",
             "nav.cta": "Projekt anfragen",
             "hero.h1": "Industrieböden, die <em>im Betrieb</em> bestehen.",
             "hero.lede": "Heiko Schalla — Ihr Ansprechpartner für Industrieböden. Wir entwickeln Fußbodenprojekte und setzen sie für Sie um: von der Systemauswahl über die Ausführung bis zur mängelfreien Übergabe, in Deutschland und Südostasien.",
@@ -557,6 +605,20 @@
             "p5.place": "Phnom Penh, Kambodscha",
             "fi.p": "floor.in — das Fachmagazin für Industrieböden.<br /><b>Geschäftsführer &amp; Inhaber: Heiko Schalla.</b>",
             "fi.btn": "floor.in besuchen",
+            "tf.h2": "Fachmessen",
+            "tf.intro": "Wo sich die Bodenbranche trifft, sind wir unterwegs: Fachmessen sind für uns der Ort für Herstellergespräche, neue Systeme und persönliche Kontakte. Hier finden Sie kommende Termine und Rückblicke auf besuchte Veranstaltungen.",
+            "tf.upcoming": "Demnächst",
+            "tf.u1t": "BAU 2027 — München",
+            "tf.u1p": "11.–15. Januar 2027 · Messe München. Weltleitmesse für Architektur, Materialien und Systeme. Heiko Schalla ist am 13. und 14. Januar 2027 vor Ort — sprechen Sie ihn gern an.",
+            "tf.u2t": "World of Concrete India 2027 — Mumbai",
+            "tf.u2p": "20.–22. Oktober 2027 · Bombay Exhibition Centre (NESCO), Mumbai. 13. Ausgabe der indischen Leitmesse für Beton und Bau, mit eigenem Bereich für Industrieböden; Veranstalter: Informa Markets India, über 300 Aussteller. <a href=\"https://woc-india.com\" target=\"_blank\" rel=\"noopener\">woc-india.com</a>",
+            "tf.u3t": "EXCON 2027 — Bengaluru",
+            "tf.u3p": "7.–11. Dezember 2027 · Bangalore International Exhibition Centre (BIEC). Südasiens große Fachmesse für Baumaschinen und Bautechnik; Veranstalter: CII (Confederation of Indian Industry).",
+            "tf.reviews": "Rückblicke",
+            "tf.r1t": "Xingyi International Symposium &amp; World Flooring Development Summit — Jinjiang, Fujian (China)",
+            "tf.r1p": "17. Ausgabe, 21.–23. April 2026. Das jährliche internationale Treffen der Bodenbranche bei Xingyi in Fujian. Heiko Schalla nahm drei Jahre in Folge teil.",
+            "tf.r2t": "World of Concrete India 2026 — Mumbai",
+            "tf.r2p": "12. Ausgabe, 3.–5. Juni 2026 · Bombay Exhibition Centre. Nach Veranstalterangaben über 400 Marken und mehr als 18.000 Fachbesucher.",
             "ct.h2": "Sprechen wir über Ihren Boden.",
             "ct.p": "Ob Neubau, Sanierung oder Investition in Kambodscha: Schildern Sie kurz Ihr Vorhaben — Sie erhalten eine ehrliche Ersteinschätzung, ob und wie ich helfen kann.",
             "ct.btn": "E-Mail schreiben",
@@ -580,6 +642,7 @@
             "nav.services": "Services",
             "nav.cambodia": "Cambodia",
             "nav.partners": "Partners",
+            "nav.fairs": "Trade Fairs",
             "nav.cta": "Request a project",
             "hero.h1": "Industrial floors that prove themselves <em>in operation</em>.",
             "hero.lede": "Heiko Schalla — your contact for industrial flooring. We develop flooring projects and implement them for you: from system selection and installation through to a defect-free handover, in Germany and Southeast Asia.",
@@ -641,6 +704,20 @@
             "p5.place": "Phnom Penh, Cambodia",
             "fi.p": "floor.in — the trade magazine for industrial flooring.<br /><b>CEO &amp; Owner: Heiko Schalla.</b>",
             "fi.btn": "Visit floor.in",
+            "tf.h2": "Trade Fairs",
+            "tf.intro": "Where the flooring industry meets, we are on site: for us, trade fairs are the place for talks with manufacturers, new systems and personal contacts. Here you will find upcoming dates and reviews of events we attended.",
+            "tf.upcoming": "Upcoming",
+            "tf.u1t": "BAU 2027 — Munich",
+            "tf.u1p": "11–15 January 2027 · Messe München. The world's leading trade fair for architecture, materials and systems. Heiko Schalla will be on site on 13 and 14 January 2027 — feel free to say hello.",
+            "tf.u2t": "World of Concrete India 2027 — Mumbai",
+            "tf.u2p": "20–22 October 2027 · Bombay Exhibition Centre (NESCO), Mumbai. 13th edition of India's leading concrete and construction show, with a dedicated flooring segment; organised by Informa Markets India, 300+ exhibitors. <a href=\"https://woc-india.com\" target=\"_blank\" rel=\"noopener\">woc-india.com</a>",
+            "tf.u3t": "EXCON 2027 — Bengaluru",
+            "tf.u3p": "7–11 December 2027 · Bangalore International Exhibition Centre (BIEC). South Asia's major exhibition for construction equipment and technology; organised by CII (Confederation of Indian Industry).",
+            "tf.reviews": "Reviews",
+            "tf.r1t": "Xingyi International Symposium &amp; World Flooring Development Summit — Jinjiang, Fujian (China)",
+            "tf.r1p": "17th edition, 21–23 April 2026. The annual international flooring industry meeting hosted by Xingyi in Fujian. Heiko Schalla took part three years in a row.",
+            "tf.r2t": "World of Concrete India 2026 — Mumbai",
+            "tf.r2p": "12th edition, 3–5 June 2026 · Bombay Exhibition Centre. According to the organiser: more than 400 brands and over 18,000 trade visitors.",
             "ct.h2": "Let's talk about your floor.",
             "ct.p": "Whether new build, refurbishment or an investment in Cambodia: briefly describe your project — you will receive an honest initial assessment of whether and how I can help.",
             "ct.btn": "Write an email",
